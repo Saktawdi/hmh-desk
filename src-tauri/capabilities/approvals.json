@@ -1,0 +1,11 @@
+{
+  "identifier": "uat-decisions",
+  "windows": [
+    "main",
+    "tray"
+  ],
+  "permissions": [
+    "allow-uat-authorization-approve",
+    "allow-uat-authorization-reject"
+  ]
+}

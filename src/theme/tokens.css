@@ -1,0 +1,47 @@
+:root,
+[data-theme='Light'] {
+  color-scheme: light;
+  --surface-card: rgba(255, 255, 255, 0.72);
+  --surface-card-hover: rgba(255, 255, 255, 0.88);
+  --border-hairline: rgba(0, 0, 0, 0.06);
+  --text-primary: #1b1b1b;
+  --text-secondary: #5c5c5c;
+  --accent-primary: #0067c0;
+  --status-ok: #107c10;
+  --status-warn: #c19c00;
+  --status-err: #c42b1c;
+  --shell: rgba(237, 241, 245, 0.86);
+  --blur-tint: rgba(237, 241, 245, 0.64);
+  --canvas: rgba(247, 249, 251, 0.73);
+  --glass: rgba(249, 250, 252, 0.96);
+  --track: rgba(0, 0, 0, 0.08);
+  --inverse: #fff;
+  --shadow: rgba(0, 0, 0, 0.12);
+  --tray-border: rgba(0, 0, 0, 0.08);
+  --tray-shadow: rgba(0, 0, 0, 0.14);
+  --veil: rgba(0, 0, 0, 0.21);
+  --accent-soft: color-mix(in srgb, var(--accent-primary) 9%, transparent);
+  --mono: 'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace;
+}
+[data-theme='Dark'] {
+  color-scheme: dark;
+  --surface-card: rgba(32, 32, 32, 0.72);
+  --surface-card-hover: rgba(45, 45, 45, 0.82);
+  --border-hairline: rgba(255, 255, 255, 0.07);
+  --text-primary: #f3f3f3;
+  --text-secondary: #a6a6a6;
+  --accent-primary: #60cdff;
+  --status-ok: #6ccb5f;
+  --status-warn: #fce100;
+  --status-err: #ff99a4;
+  --shell: rgba(29, 33, 38, 0.92);
+  --blur-tint: rgba(29, 33, 38, 0.76);
+  --canvas: rgba(22, 24, 28, 0.78);
+  --glass: rgba(37, 40, 44, 0.97);
+  --track: rgba(255, 255, 255, 0.1);
+  --inverse: #101820;
+  --shadow: rgba(0, 0, 0, 0.28);
+  --tray-border: rgba(255, 255, 255, 0.1);
+  --tray-shadow: rgba(0, 0, 0, 0.28);
+  --veil: rgba(0, 0, 0, 0.36);
+}

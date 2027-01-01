@@ -1,0 +1,30 @@
+{
+  "identifier": "main-read",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "allow-config",
+    "allow-shortcut-check",
+    "allow-projects",
+    "allow-project-probe",
+    "allow-instruction-budget",
+    "allow-project-status",
+    "allow-preflight",
+    "allow-source-test",
+    "allow-hosts",
+    "allow-global-status",
+    "allow-global-backups",
+    "allow-skills",
+    "allow-validate-mcp",
+    "allow-uat-status",
+    "allow-uat-authorizations",
+    "allow-reports",
+    "allow-doctor",
+    "allow-flywheel-preview",
+    "allow-check-cli-update",
+    "allow-uat-thumbnail"
+  ]
+}

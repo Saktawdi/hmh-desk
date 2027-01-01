@@ -1,0 +1,36 @@
+{
+  "identifier": "main-write",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "updater:default",
+    "process:allow-restart",
+    "core:resources:allow-close",
+    "allow-update-config",
+    "allow-pick-folder",
+    "allow-project-init",
+    "allow-forget-guest",
+    "allow-project-upgrade",
+    "allow-source-sync",
+    "allow-source-use",
+    "allow-source-edit",
+    "allow-custom-host",
+    "allow-global-sync",
+    "allow-global-rollback",
+    "allow-write-mcp",
+    "allow-uat-init",
+    "allow-uat-archive",
+    "allow-flywheel",
+    "allow-update-cli-binary",
+    "allow-window-action",
+    "allow-update-hint",
+    "allow-project-edit",
+    "allow-project-forget",
+    "allow-ignore-uat",
+    "allow-uat-repair",
+    "allow-reveal-issue",
+    "allow-open-uat-file",
+    "allow-reveal-uat-path"
+  ]
+}
