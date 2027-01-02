@@ -16,8 +16,21 @@
 
 ## Install and get started
 
-1. Download the Windows installer (`-setup.exe`) from [GitHub Releases](https://github.com/Saktawdi/hmh-desk/releases/latest), install it and open HMH Desk.
-2. **Existing CLI users need no setup.** HMH Desk reads `~/.hello-my-harness/` automatically and uses the same projects, settings and local vault. On a fresh installation, follow the prompt to add a source, then add a project from the board.
+Download the package for your system from [GitHub Releases](https://github.com/Saktawdi/hmh-desk/releases/latest).
+
+| Platform | Package | Approx. size | How to install |
+| --- | --- | --- | --- |
+| Windows x64 | `*-setup.exe` | 4.2 MB | Double-click the installer and follow the prompts. |
+| macOS (Apple Silicon) | `.dmg` | 7.7 MB | Open the disk image and drag HMH Desk to the Applications folder. |
+| Linux x64 | `.deb` (recommended) | 6.9 MB | On Debian, Ubuntu and related distributions, install it with your package manager. |
+| Linux x64 | `.AppImage` (alternative) | 78.6 MB | Mark the file as executable in its properties, then double-click it to run. |
+
+> If **macOS** blocks the app on first launch because it hasn’t been notarized, make sure you trust the download source. Then go to **System Settings → Privacy & Security** and click **Open Anyway**, or run `xattr -cr "/Applications/HMH Desk.app"` in Terminal and try again.
+
+All update packages include a `.sig` signature and share one `latest.json` update manifest. On macOS, the signature covers the `.app.tar.gz` update package.
+
+1. Open HMH Desk after installation.
+2. **Existing CLI users don’t need to migrate any data.** HMH Desk shares `~/.hello-my-harness/` with the `hmh` CLI and automatically uses your existing projects, settings and local vault. On a fresh installation, follow the prompt to add a source, then add a project from the board.
 3. Choose **By workflow** and drag a card to update its status. For user acceptance testing (UAT), open the vault to review the agent’s request, enter a credential or approve a site grant.
 
 **The CLI runs 100% independently.** Every CLI workflow is available without the desktop. HMH Desk adds a graphical interface to `hmh-core`. [Install the CLI](https://github.com/Saktawdi/hello-my-harness/blob/main/README.en.md)

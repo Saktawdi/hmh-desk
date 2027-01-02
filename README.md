@@ -16,9 +16,22 @@
 
 ## 安装与上手
 
-1. 从 [GitHub Releases](https://github.com/Saktawdi/hmh-desk/releases/latest) 下载 Windows 安装包（`-setup.exe`），安装后打开 HMH Desk。
-2. **已有 CLI 用户零配置接入。** 桌面端自动读取 `~/.hello-my-harness/`，沿用项目登记、配置和本地保险箱。全新安装时，先按引导添加母库源，再在「项目雷达」点「接入项目」。
-3. 在看板上选「按工作流」，拖动卡片更新进度。需要验收时，打开「UAT 保险箱」核对 Agent 提案，录入凭据或批准本次站点请求。
+从 [GitHub Releases](https://github.com/Saktawdi/hmh-desk/releases/latest) 下载适合你系统的安装包。
+
+| 平台 | 安装包 | 大小（约） | 安装方式 |
+| --- | --- | --- | --- |
+| Windows x64 | `*-setup.exe` | 4.2 MB | 双击安装包，按提示完成安装。 |
+| macOS（Apple Silicon） | `.dmg` | 7.7 MB | 打开磁盘映像，将 HMH Desk 拖到「应用程序」文件夹。 |
+| Linux x64 | `.deb`（首选） | 6.9 MB | 在 Debian、Ubuntu 等发行版上用软件包管理器安装。 |
+| Linux x64 | `.AppImage`（备选） | 78.6 MB | 在文件属性中允许作为程序执行，然后双击运行。 |
+
+> 首次打开时，若 **macOS** 因应用未经公证而阻止启动，请先确认下载来源可信。然后在 **「系统设置」→「隐私与安全性」** 中点击 **「仍要打开」**，或在终端运行 `xattr -cr "/Applications/HMH Desk.app"` 后重试。
+
+所有平台的更新包均附带 `.sig` 签名，并共用一份 `latest.json` 更新清单。macOS 的签名对应 `.app.tar.gz` 更新包。
+
+1. 安装后打开 HMH Desk。
+2. **已有 CLI 用户零迁移。** HMH Desk 与 `hmh` CLI 共享 `~/.hello-my-harness/`，自动沿用项目登记、配置和本地保险箱。全新安装时，先按引导添加母库源，再在「项目雷达」点「接入项目」。
+3. 在看板上选 **「按工作流」**，拖动卡片更新进度。需要验收时，打开「UAT 保险箱」核对 Agent 提案，录入凭据或批准本次站点请求。
 
 **纯 CLI 100% 独立可用。** 全部 CLI 工作流都可单独运行，桌面端通过 `hmh-core` 提供图形界面。[安装 CLI](https://github.com/Saktawdi/hello-my-harness#快速开始)
 
